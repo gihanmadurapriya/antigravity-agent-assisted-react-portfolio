@@ -128,7 +128,7 @@ export const About = () => {
                     <div className="absolute bottom-4 left-4 right-4 text-left">
                       <div className="text-white font-bold text-base">{personalInfo.name}</div>
                       <div className="text-xs text-indigo-400 font-mono">{personalInfo.role}</div>
-                      <div className="text-[11px] text-slate-300 mt-1">📍 San Francisco, CA</div>
+                      <div className="text-[11px] text-slate-300 mt-1">📍 Colombo, SL</div>
                     </div>
                   </div>
                 </div>
