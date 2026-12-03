@@ -20,7 +20,7 @@ export const portfolioData = {
     github: "https://github.com/gihanmadurapriya",
     linkedin: "https://www.linkedin.com/in/gihan-madurapriya/",
     twitter: "https://x.com",
-    calendly: "https://calendly.com",
+    calendly: "https://calendly.com/gihangreshan/30min",
     resumeUrl: "#resume",
     stats: [
       { id: 1, label: "Years Experience", value: "3+", detail: "Production software engineering" },
