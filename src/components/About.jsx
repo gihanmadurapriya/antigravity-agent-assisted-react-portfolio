@@ -144,7 +144,7 @@ export const About = () => {
 
               <div className="md:col-span-8 space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed p-6 sm:p-8 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">
-                  Building software that stands the test of scale & simplicity
+                  Learning the principles of software engineering, one meaningful project at a time.
                 </h3>
                 {about.story.map((paragraph, idx) => (
                   <p key={idx} className="text-slate-300">
@@ -157,7 +157,7 @@ export const About = () => {
                     <span className="w-2 h-2 rounded-full bg-indigo-400"></span> Primary Focus: React & Distributed Systems
                   </span>
                   <span className="flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-purple-400"></span> Location: San Francisco, CA (Remote Friendly)
+                    <span className="w-2 h-2 rounded-full bg-purple-400"></span> Location: Colombo, SL (Remote Friendly)
                   </span>
                 </div>
               </div>

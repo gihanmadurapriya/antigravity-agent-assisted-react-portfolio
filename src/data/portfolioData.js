@@ -6,7 +6,7 @@ export const portfolioData = {
     avatar: 'avatar.png' ,
     taglines: [
       "Full-Stack Software Engineer",
-      "Cloud & Distributed Systems Architect",
+      "Software Tester & Quality Assurance Specialist",
       "Modern React & Next.js Specialist",
       "Open Source Contributor & Mentor"
     ],
@@ -24,18 +24,20 @@ export const portfolioData = {
     resumeUrl: "#resume",
     stats: [
       { id: 1, label: "Years Experience", value: "3+", detail: "Production software engineering" },
-      { id: 2, label: "Projects Delivered", value: "35+", detail: "Web apps, APIs & cloud platforms" },
-      { id: 3, label: "Users Reached", value: "250K+", detail: "Active monthly visitors" },
-      { id: 4, label: "Open Source Stars", value: "1.4K+", detail: "Across public repositories" }
+      { id: 2, label: "Projects Delivered", value: "5+", detail: "Web apps, APIs & cloud platforms" },
+      { id: 3, label: "Users Reached", value: "1k+", detail: "Active monthly visitors" },
+      { id: 4, label: "Open Source Stars", value: "50+", detail: "Across public repositories" }
     ]
   },
 
   about: {
-    story: [
-      "Hey there! I am Gihan, a software engineer with a deep passion for building resilient, responsive, and aesthetically refined digital experiences. My journey began when I hacked together my first web game at age 15, and since then, I've transformed that curiosity into engineering mission-critical applications that serve hundreds of thousands of users.",
-      "Over the past 4+ years, I have architected distributed web services, spearheaded frontend modernizations using React and TypeScript, and deployed scalable Kubernetes clusters across multi-cloud environments.",
-      "When I am not designing system architectures or writing clean, maintainable code, you'll find me contributing to open-source developer tooling, mentoring junior developers at local hackathons, or brewing pour-over specialty coffee."
-    ],
+   story: [
+  "Hey there! I'm Gihan, a Software Engineering undergraduate at the Open University of Sri Lanka (OUSL), passionate about building practical software solutions and exploring how technology can solve real-world problems. My interest in software development comes from curiosity, continuous learning, and the satisfaction of turning ideas into working applications.",
+
+  "Throughout my academic journey, I have explored web development, full-stack application development, database management, and software testing. I enjoy working with technologies such as JavaScript, React, PHP, MySQL, and Node.js while continuously strengthening my software engineering fundamentals through academic and personal projects.",
+
+  "Beyond coding, I contribute to software quality activities through the Software Engineering Society at OUSL and offer web application development support to small retail businesses and organizations. I believe becoming a good software engineer is a continuous journey of learning, problem-solving, attention to detail, and building solutions that create real value."
+],
     coreValues: [
       {
         title: "User-Centric Performance",
@@ -67,7 +69,6 @@ export const portfolioData = {
           { name: "TypeScript", level: 92 },
           { name: "Next.js (App Router)", level: 90 },
           { name: "Tailwind CSS & Styling", level: 95 },
-          { name: "State Management (Zustand / Redux)", level: 88 },
           { name: "Vite & Modern Tooling", level: 92 }
         ]
       },
@@ -77,18 +78,16 @@ export const portfolioData = {
         skills: [
           { name: "Node.js & Express", level: 90 },
           { name: "Python & FastAPI", level: 86 },
-          { name: "REST & GraphQL APIs", level: 92 },
+          { name: "REST APIs", level: 92 },
           { name: "Microservices Architecture", level: 85 },
           { name: "WebSockets & Realtime", level: 88 },
-          { name: "Go (Golang basics)", level: 75 }
         ]
       },
       {
         category: "Databases & Cloud",
         icon: "Cloud",
         skills: [
-          { name: "PostgreSQL & Prisma", level: 92 },
-          { name: "Redis & In-Memory Caching", level: 88 },
+          { name: "MongoDB & MySQL", level: 92 },
           { name: "AWS (S3, Lambda, ECS, RDS)", level: 86 },
           { name: "Docker & Containerization", level: 90 },
           { name: "Kubernetes & Helm", level: 80 },
@@ -100,20 +99,35 @@ export const portfolioData = {
         icon: "Brain",
         skills: [
           { name: "OpenAI & Anthropic APIs", level: 88 },
-          { name: "LangChain & Vector DBs", level: 82 },
-          { name: "Jest, Vitest & Playwright", level: 85 },
+          { name: "Postman, Selenium & Playwright", level: 85 },
           { name: "Git & Collaborative Workflows", level: 95 },
           { name: "Linux & Shell Scripting", level: 86 },
           { name: "Figma to Code Implementation", level: 90 }
         ]
       }
     ],
-    funFacts: [
-      { icon: "Coffee", label: "Specialty Coffee", detail: "Enthusiast of pour-over V60 and Aeropress techniques" },
-      { icon: "Award", label: "3x Hackathon Winner", detail: "1st place at CalHacks, HackTech & DevPost Global" },
-      { icon: "Activity", label: "Endurance Runner", detail: "Completed 2 half-marathons, targeting full 42km next year" },
-      { icon: "BookOpen", label: "Continuous Reader", detail: "Read 24 books on distributed computing & tech philosophy" }
-    ]
+funFacts: [
+  {
+    icon: "Activity",
+    label: "Passionate Developer",
+    detail: "Enjoy building web applications and exploring new technologies"
+  },
+  {
+    icon: "Award",
+    label: "Lifelong Learner",
+    detail: "Currently pursuing a Bachelor of Software Engineering at OUSL"
+  },
+  {
+    icon: "Brain",
+    label: "Quality Mindset",
+    detail: "Interested in software testing, debugging, and attention to detail"
+  },
+  {
+    icon: "BookOpen",
+    label: "Curious Thinker",
+    detail: "Enjoy exploring software engineering concepts, personal growth, and Buddhist philosophy"
+  }
+],
   },
 
   education: [
@@ -168,7 +182,7 @@ export const portfolioData = {
   projects: [
 {
   id: "proj-1",
-  title: "Dental Appointment Management System",
+  title: " MediDent - Dental Appointment Management System",
   category: "Full-Stack",
   shortDesc:
     "A PHP and MySQL-based public hospital dental appointment system where nurses manage appointment schedules, assign dates to patients, and review rescheduling requests.",
@@ -177,7 +191,7 @@ export const portfolioData = {
   tags: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Vanilla JS"],
   metrics: "Role-based appointment management with separate nurse and patient dashboards",
   demoUrl: "",
-  githubUrl: "https://github.com/gihanmadurapriya/public-hospital-dental-appointment-system",
+  githubUrl: "https://github.com/gihanmadurapriya/MediDent-public-hospital-dental-appointment-system",
   caseStudy: {
     problem:
       "Public hospital dental clinics need an organized appointment scheduling process. Allowing patients to independently select appointment dates can create scheduling conflicts and make it difficult for clinic staff to manage available slots.",
@@ -222,7 +236,7 @@ export const portfolioData = {
     }, */
 {
   id: "proj-3",
-  title: "Movie Discovery App",
+  title: "ReelNest - Movie Discovery App",
   category: "Web Applications",
   shortDesc:
     "A responsive React-based movie discovery application that allows users to explore popular movies, search for movie titles, view movie information, and save their favorite movies using TMDB API integration.",

@@ -172,26 +172,26 @@ export const Footer = () => {
             <ul className="space-y-2 text-xs sm:text-sm text-slate-400">
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  <span className="text-white font-medium">NexusCloud</span>
-                  <span className="block text-[11px] text-slate-500">Real-time telemetry & metrics</span>
+                  <span className="text-white font-medium">MediDent</span>
+                  <span className="block text-[11px] text-slate-500">Dental Appointment System</span>
                 </a>
               </li>
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  <span className="text-white font-medium">SynthMind</span>
-                  <span className="block text-[11px] text-slate-500">Autonomous multi-agent suite</span>
+                  <span className="text-white font-medium">ReelNest</span>
+                  <span className="block text-[11px] text-slate-500">Movie discovery app</span>
                 </a>
               </li>
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  <span className="text-white font-medium">PulseFlow</span>
-                  <span className="block text-[11px] text-slate-500">Collaborative canvas studio</span>
+                  {/* <span className="text-white font-medium">PulseFlow</span>
+                  <span className="block text-[11px] text-slate-500">Collaborative canvas studio</span> */}
                 </a>
               </li>
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  <span className="text-white font-medium">HyperPay</span>
-                  <span className="block text-[11px] text-slate-500">Global merchant checkout</span>
+                  {/* <span className="text-white font-medium">HyperPay</span>
+                  <span className="block text-[11px] text-slate-500">Global merchant checkout</span> */}
                 </a>
               </li>
             </ul>
