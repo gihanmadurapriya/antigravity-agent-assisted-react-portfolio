@@ -82,7 +82,7 @@ export const Navbar = ({ onOpenResume }) => {
             </div>
             <div className="flex flex-col">
               <span className="text-white group-hover:text-indigo-400 transition-colors font-mono font-bold leading-none">
-                Alex.dev<span className="text-indigo-400">()</span>
+                Gihan.dev<span className="text-indigo-400">()</span>
               </span>
               <span className="text-[10px] text-emerald-400 flex items-center gap-1 font-sans font-medium mt-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>

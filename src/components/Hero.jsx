@@ -83,7 +83,7 @@ export const Hero = ({ onOpenResume }) => {
               </span>
               <span>{personalInfo.availabilityBadge}</span>
               <span className="text-slate-600">•</span>
-              <span className="text-slate-400 hidden sm:inline">San Francisco & Remote</span>
+              <span className="text-slate-400 hidden sm:inline">Colombo & Remote</span>
             </div>
 
             {/* Main Greeting */}

@@ -43,7 +43,7 @@ export const Contact = () => {
       const now = new Date();
       // Format time in US Pacific
       const formatted = now.toLocaleTimeString('en-US', {
-        timeZone: 'America/Los_Angeles',
+        timeZone: 'Asia/Colombo',
         hour: '2-digit',
         minute: '2-digit',
         second: '2-digit',
@@ -60,7 +60,7 @@ export const Contact = () => {
   const topicOptions = [
     'Full-Time Role',
     'Contract / Freelance',
-    'Architecture Review',
+    'Volunteer / Open Source',
     'Mentorship / Speaking',
     'General Inquiry'
   ];
@@ -139,7 +139,7 @@ export const Contact = () => {
                 </span>
               </div>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Currently reviewing opportunities for Senior Full-Stack Engineer, Frontend Lead, and Cloud Architect roles.
+                Currently reviewing opportunities for Intern Full-Stack Engineer, Frontend Developer, and Entry Level Software Engineering roles.
               </p>
             </div>
 
@@ -205,7 +205,7 @@ export const Contact = () => {
                   </div>
                   <div>
                     <span className="text-[11px] font-mono text-slate-400 block">Location</span>
-                    <span className="text-xs font-semibold text-white">San Francisco, CA</span>
+                    <span className="text-xs font-semibold text-white">Colombo, SL</span>
                   </div>
                 </div>
 

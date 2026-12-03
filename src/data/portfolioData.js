@@ -1,8 +1,9 @@
+
 export const portfolioData = {
   personalInfo: {
-    name: "Alex Morgan",
-    role: "Full-Stack Software Engineer & Cloud Architect",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&auto=format&fit=crop&q=80",
+    name: "Gihan Madurapriya",
+    role: "Full-Stack Software Engineer & Software Tester",
+    avatar: 'avatar.png' ,
     taglines: [
       "Full-Stack Software Engineer",
       "Cloud & Distributed Systems Architect",
@@ -11,18 +12,18 @@ export const portfolioData = {
     ],
     bioSummary:
       "Bridging the gap between beautiful user experiences and high-throughput scalable backend architectures. Focused on React 19, TypeScript, cloud-native deployments, and modern AI workflows.",
-    location: "San Francisco, CA (Open to Worldwide Remote & Relocation)",
-    email: "alex.morgan.dev@example.com",
-    phone: "+1 (555) 389-7241",
+    location: "Colombo, SL (Open to Worldwide Remote & Relocation)",
+    email: "gihan.madurapriya@gmail.com",
+    phone: "+94 (77) 190-3008",
     status: "Available for Full-time Roles & High-Impact Contracts",
     availabilityBadge: "Open to Opportunities",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
+    github: "https://github.com/gihanmadurapriya",
+    linkedin: "https://www.linkedin.com/in/gihan-madurapriya/",
     twitter: "https://x.com",
     calendly: "https://calendly.com",
     resumeUrl: "#resume",
     stats: [
-      { id: 1, label: "Years Experience", value: "4+", detail: "Production software engineering" },
+      { id: 1, label: "Years Experience", value: "3+", detail: "Production software engineering" },
       { id: 2, label: "Projects Delivered", value: "35+", detail: "Web apps, APIs & cloud platforms" },
       { id: 3, label: "Users Reached", value: "250K+", detail: "Active monthly visitors" },
       { id: 4, label: "Open Source Stars", value: "1.4K+", detail: "Across public repositories" }
@@ -31,7 +32,7 @@ export const portfolioData = {
 
   about: {
     story: [
-      "Hey there! I am Alex, a software engineer with a deep passion for building resilient, responsive, and aesthetically refined digital experiences. My journey began when I hacked together my first web game at age 15, and since then, I've transformed that curiosity into engineering mission-critical applications that serve hundreds of thousands of users.",
+      "Hey there! I am Gihan, a software engineer with a deep passion for building resilient, responsive, and aesthetically refined digital experiences. My journey began when I hacked together my first web game at age 15, and since then, I've transformed that curiosity into engineering mission-critical applications that serve hundreds of thousands of users.",
       "Over the past 4+ years, I have architected distributed web services, spearheaded frontend modernizations using React and TypeScript, and deployed scalable Kubernetes clusters across multi-cloud environments.",
       "When I am not designing system architectures or writing clean, maintainable code, you'll find me contributing to open-source developer tooling, mentoring junior developers at local hackathons, or brewing pour-over specialty coffee."
     ],
@@ -118,12 +119,12 @@ export const portfolioData = {
   education: [
     {
       id: "edu-1",
-      institution: "University of California, Berkeley",
-      degree: "Bachelor of Science in Computer Science & Engineering",
-      location: "Berkeley, CA",
-      period: "2020 – 2024",
-      gpa: "3.94 / 4.00",
-      honors: "Summa Cum Laude, Dean's Honors List (All 8 Semesters)",
+      institution: "The Open University of Sri Lanka, Nugegoda",
+      degree: "Bachelor of Software Engineering Honours",
+      location: "Nugegoda, SL",
+      period: "2022 – 2026",
+      gpa: "3.40 / 4.00",
+      honors: "Shortlisted as a Top Academic Performer (First 2 Semesters)",
       description:
         "Rigorous coursework covering modern distributed systems, algorithm complexity, software engineering principles, and machine learning foundations. Served as Head Teaching Assistant for 300+ students in Data Structures.",
       coursework: [
@@ -140,56 +141,61 @@ export const portfolioData = {
         "Authored Capstone Project: 'Adaptive Distributed Cache Invalidation Protocols'"
       ]
     },
-    {
-      id: "edu-2",
-      institution: "Stanford University (Executive Education)",
-      degree: "Specialization in Advanced Cloud Architecture & Scalable Systems",
-      location: "Online / Palo Alto, CA",
-      period: "2023",
-      gpa: "Top 5% Cohort Distinction",
-      honors: "Honor Graduate with Distinction",
-      description:
-        "Intensive curriculum focused on large-scale distributed systems, multi-region cloud resilience, microservices observability, and fault-tolerant cloud design patterns.",
-      coursework: [
-        "Multi-Cloud Resiliency & Failover",
-        "Event-Driven Microservices with Kafka",
-        "Container Orchestration at Scale",
-        "Cost & Throughput Optimization"
-      ],
-      highlights: [
-        "Architected an automated multi-region failover simulator on AWS and GCP",
-        "Collaborated with industry architects on high-concurrency stress testing"
-      ]
-    }
+  {
+  id: "edu-2",
+  institution: "Kalawana National School (Advanced Level Education)",
+  degree: "Specialization in Bio Systems Technology",
+  location: "Onsite / Kalawana, Sri Lanka",
+  period: "2020",
+  gpa: "C3",
+  honors: "Three Credit Passes – District Rank: 165 (Ratnapura District)",
+  description:
+    "Studied Bio Systems Technology, focusing on the application of biological principles, scientific knowledge, and technology to agricultural systems, environmental management, and sustainable development.",
+  coursework: [
+    "Agricultural Technology",
+    "Food Science and Technology",
+    "Environmental Technology",
+    "Biological Systems and Applications"
+  ],
+  highlights: [
+    "Developed foundational knowledge of biological systems and their technological applications",
+    "Studied sustainable agricultural practices and environmental management",
+    "Gained practical exposure to technology-driven solutions in biological and agricultural contexts"
+  ]
+}
   ],
 
   projects: [
-    {
-      id: "proj-1",
-      title: "NexusCloud – Distributed Telemetry & Observability Hub",
-      category: "Full-Stack",
-      shortDesc:
-        "High-performance real-time telemetry, log streaming, and automated anomaly detection platform handling 50M+ events daily with sub-second dashboards.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
-      featured: true,
-      tags: ["React 19", "TypeScript", "Node.js", "ClickHouse", "Docker", "Tailwind CSS"],
-      metrics: "50M+ daily events processed with 99.99% uptime",
-      demoUrl: "https://example.com/nexuscloud",
-      githubUrl: "https://github.com/example/nexuscloud",
-      caseStudy: {
-        problem:
-          "Engineering teams needed unified observability for hybrid cloud microservices without paying exorbitant vendor licensing fees for slow query interfaces.",
-        solution:
-          "Engineered a lightweight telemetry pipeline using ClickHouse columnar storage, WebSockets for live push notifications, and a responsive React canvas dashboard.",
-        architecture: "React 19 frontend + Node.js ingestion gateway + ClickHouse analytical cluster + Redis caching layer.",
-        keyResults: [
-          "Reduced dashboard latency by 45% compared to legacy tools",
-          "Cut infrastructure monitoring operational costs by 60%",
-          "Handled bursts of over 12,000 logs per second without dropped packets"
-        ]
-      }
-    },
-    {
+{
+  id: "proj-1",
+  title: "Dental Appointment Management System",
+  category: "Full-Stack",
+  shortDesc:
+    "A PHP and MySQL-based public hospital dental appointment system where nurses manage appointment schedules, assign dates to patients, and review rescheduling requests.",
+  image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=800&auto=format&fit=crop&q=80",
+  featured: true,
+  tags: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Vanilla JS"],
+  metrics: "Role-based appointment management with separate nurse and patient dashboards",
+  demoUrl: "",
+  githubUrl: "https://github.com/gihanmadurapriya/public-hospital-dental-appointment-system",
+  caseStudy: {
+    problem:
+      "Public hospital dental clinics need an organized appointment scheduling process. Allowing patients to independently select appointment dates can create scheduling conflicts and make it difficult for clinic staff to manage available slots.",
+    solution:
+      "Developed a web-based dental appointment management prototype where nurses have control over appointment scheduling. Patients can view their appointments and submit rescheduling requests, which nurses review and handle by assigning new appointment dates.",
+    architecture:
+      "HTML, CSS and Vanilla JavaScript frontend + PHP backend + MySQL relational database.",
+    keyResults: [
+      "Implemented separate dashboards for nurses and patients",
+      "Enabled nurses to manage and assign patient appointment dates",
+      "Implemented patient rescheduling requests with nurse review and reassignment",
+      "Created a MySQL database setup script for application initialization",
+      "Provided demo accounts for testing different user roles",
+      "Developed a simple and user-friendly clinic management interface"
+    ]
+  }
+},
+/*     {
       id: "proj-2",
       title: "SynthMind – Collaborative Multi-Agent AI Workflow Suite",
       category: "AI & ML",
@@ -213,33 +219,37 @@ export const portfolioData = {
           "Sub-100ms response rendering via chunked HTTP streaming"
         ]
       }
-    },
-    {
-      id: "proj-3",
-      title: "PulseFlow – Real-Time Multiplayer Whiteboard & Wireframe Studio",
-      category: "Web Applications",
-      shortDesc:
-        "Interactive collaborative canvas supporting zero-latency multiplayer drawing, smart geometric snapping, code exporting, and end-to-end encrypted rooms.",
-      image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&auto=format&fit=crop&q=80",
-      featured: true,
-      tags: ["React", "HTML5 Canvas", "CRDT (Yjs)", "WebSockets", "Zustand", "Tailwind CSS"],
-      metrics: "Sub-25ms peer sync with 15k+ active shared boards",
-      demoUrl: "https://example.com/pulseflow",
-      githubUrl: "https://github.com/example/pulseflow",
-      caseStudy: {
-        problem:
-          "Existing remote whiteboard tools are bloated, slow on low-bandwidth networks, and suffer from state desynchronization conflicts.",
-        solution:
-          "Built a lightweight HTML5 Canvas renderer powered by CRDT conflict-free replicated data types and optimistic local updates.",
-        architecture: "React frontend with 60fps Canvas engine + Yjs WebRTC provider + Cloudflare Workers turn relay.",
-        keyResults: [
-          "Seamless collaboration across 50 simultaneous cursors per board",
-          "Zero conflict data loss during network reconnects",
-          "Featured on Product Hunt Top 5 Developer Tools of the Day"
-        ]
-      }
-    },
-    {
+    }, */
+{
+  id: "proj-3",
+  title: "Movie Discovery App",
+  category: "Web Applications",
+  shortDesc:
+    "A responsive React-based movie discovery application that allows users to explore popular movies, search for movie titles, view movie information, and save their favorite movies using TMDB API integration.",
+  image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
+  featured: true,
+  tags: ["React", "JavaScript", "TMDB API", "CSS3", "REST API", "Vite"],
+  metrics: "Movie discovery application powered by real-time TMDB API data",
+  demoUrl: "https://movie-discovery-react-app.vercel.app/",
+  githubUrl: "https://github.com/gihanmadurapriya/react-movie-app",
+  caseStudy: {
+    problem:
+      "Finding movies across different genres and keeping track of interesting titles can be difficult without a centralized movie discovery platform.",
+    solution:
+      "Developed a responsive movie discovery application using React and the TMDB API, enabling users to browse popular movies, search for specific titles, explore movie information, and save their favorite movies.",
+    architecture:
+      "React frontend + TMDB REST API integration + JavaScript application logic + CSS responsive styling.",
+    keyResults: [
+      "Integrated the TMDB API to retrieve movie information",
+      "Implemented popular movie browsing functionality",
+      "Developed movie search functionality",
+      "Enabled users to save and manage favorite movies",
+      "Created a responsive interface for different screen sizes",
+      "Used reusable React components to organize the application"
+    ]
+  }
+}, 
+   /*  {
       id: "proj-4",
       title: "HyperPay – Global Multi-Currency Checkout & Merchant Engine",
       category: "Full-Stack",
@@ -263,8 +273,8 @@ export const portfolioData = {
           "Fully compliant with PCI-DSS Level 1 standards"
         ]
       }
-    },
-    {
+    }, */
+    /* {
       id: "proj-5",
       title: "EcoTrack – Cloud Infrastructure Carbon & Energy Intelligence",
       category: "Cloud & DevOps",
@@ -288,8 +298,8 @@ export const portfolioData = {
           "Generated audit-grade ESG compliance certificates"
         ]
       }
-    },
-    {
+    }, */
+  /*   {
       id: "proj-6",
       title: "DevPulse – Engineering Velocity & DORA Metrics Suite",
       category: "Web Applications",
@@ -313,43 +323,56 @@ export const portfolioData = {
           "Received 4.9/5 satisfaction from lead software engineering directors"
         ]
       }
-    }
+    } */
   ],
 
   volunteering: [
-    {
-      id: "vol-1",
-      role: "Lead Community Organizer & Senior Mentor",
-      organization: "Google Developer Student Clubs & Tech Alliance",
-      period: "2022 – Present",
-      location: "San Francisco Bay Area",
-      badge: "Community Leadership",
-      description:
-        "Directing hands-on technical workshops, career roadmaps, and mentoring underrepresented students breaking into software engineering and cloud technologies.",
-      impactPoints: [
-        "Mentored over 150+ students in modern web development, algorithms, and technical interview preparation",
-        "Organized 12 in-person code sprints and regional hackathon welcoming 600+ collegiate participants",
-        "Secured $15,000+ in sponsor funding from technology companies for student scholarships and equipment"
-      ],
-      skills: ["Technical Mentorship", "Community Organizing", "Public Speaking", "Workshops"]
-    },
-    {
-      id: "vol-2",
-      role: "Open-Source Lead Software Engineer",
-      organization: "Code for Good & Non-Profit Digital Pantry Project",
-      period: "2021 – 2023",
-      location: "Remote",
-      badge: "Social Impact Tech",
-      description:
-        "Volunteered engineering time to build and deploy an open-source, mobile-accessible food shelter inventory management system used by community pantries.",
-      impactPoints: [
-        "Architected real-time inventory tracking used across 14 local food distribution centers",
-        "Reduced perishable food spoilage by 28% through predictive expiration alerts",
-        "Engineered accessibility-first UI compliant with WCAG 2.1 AA guidelines for non-technical volunteers"
-      ],
-      skills: ["Open Source", "WCAG Accessibility", "Full-Stack React", "Social Impact"]
-    },
-    {
+{
+  id: "vol-1",
+  role: "Software Tester",
+  organization: "Software Engineering Society – Open University of Sri Lanka (OUSL)",
+  period: "",
+  location: "Nawala, Sri Lanka",
+  badge: "Technical Contribution",
+  description:
+    "Contributing to software quality activities within the Software Engineering Society at OUSL by reviewing application functionality, identifying defects, and supporting the development of reliable software solutions.",
+  impactPoints: [
+    "Performed software testing to identify functional issues and unexpected application behavior",
+    "Reported and documented software defects to support debugging and improvements",
+    "Collaborated with team members to improve application quality and reliability"
+  ],
+  skills: [
+    "Software Testing",
+    "Manual Testing",
+    "Bug Reporting",
+    "Attention to Detail",
+    "Team Collaboration"
+  ]
+},
+{
+  id: "vol-2",
+  role: "Volunteer Web Application Developer",
+  organization: "Independent Community Contribution",
+  period: "Present",
+  location: "Sri Lanka",
+  badge: "Volunteer Contribution",
+  description:
+    "Providing web application development services free of charge to small retail businesses and organizations, helping them improve their digital presence and simplify business operations.",
+  impactPoints: [
+    "Developing web-based solutions to address the operational needs of small businesses",
+    "Helping small retail organizations improve their online presence through digital solutions",
+    "Applying software engineering principles to build practical and user-friendly applications"
+  ],
+  skills: [
+    "Web Development",
+    "React",
+    "JavaScript",
+    "PHP",
+    "MySQL",
+    "Problem Solving"
+  ]
+},
+/*     {
       id: "vol-3",
       role: "Weekend STEM & Coding Youth Instructor",
       organization: "Youth & Girls in Tech Initiative",
@@ -364,35 +387,50 @@ export const portfolioData = {
         "Awarded Volunteer of the Year in Education by the regional tech outreach board"
       ],
       skills: ["Curriculum Design", "STEM Education", "Youth Empowerment", "Creative Coding"]
-    }
+    } */
   ],
 
   certificates: [
-    {
-      id: "cert-1",
-      title: "AWS Certified Solutions Architect – Associate",
-      issuer: "Amazon Web Services (AWS)",
-      issueDate: "October 2024",
-      validUntil: "October 2027",
-      credentialId: "AWS-SAA-88492019",
-      verifyUrl: "https://aws.amazon.com/verification",
-      badgeColor: "from-amber-500 to-orange-600",
-      icon: "Cloud",
-      skills: ["VPC & Networking", "High Availability & Multi-AZ", "S3 & DynamoDB", "IAM Security", "Serverless Lambda"]
-    },
-    {
-      id: "cert-2",
-      title: "Google Cloud Professional Cloud Architect",
-      issuer: "Google Cloud (GCP)",
-      issueDate: "August 2024",
-      validUntil: "August 2026",
-      credentialId: "GCP-PCA-49102840",
-      verifyUrl: "https://cloud.google.com/certification",
-      badgeColor: "from-blue-500 to-indigo-600",
-      icon: "Server",
-      skills: ["Google Kubernetes Engine (GKE)", "BigQuery & Bigtable", "Cloud IAM & Governance", "Disaster Recovery", "Hybrid Connectivity"]
-    },
-    {
+{
+  id: "cert-1",
+  title: "AWS Cloud Technical Essentials",
+  issuer: "Amazon Web Services (AWS) – Coursera",
+  issueDate: "October 2024",
+  validUntil: "Lifetime Credential",
+  credentialId: "A002VEJJBVI9",
+  verifyUrl: "https://www.coursera.org/account/accomplishments/verify/A002VEJJBVI9",
+  badgeColor: "from-amber-500 to-orange-600",
+  icon: "Cloud",
+  skills: [
+    "AWS Cloud Fundamentals",
+    "Cloud Computing",
+    "AWS Global Infrastructure",
+    "Amazon EC2",
+    "Amazon S3",
+    "AWS Networking",
+    "Cloud Security Fundamentals"
+  ]
+},
+{
+  id: "cert-2",
+  title: "Google AI Essentials",
+  issuer: "Google",
+  issueDate: " October 2025",
+  validUntil: "Lifetime Credential",
+  credentialId: "D7VDWUANI2VF",
+  verifyUrl: "https://www.coursera.org/account/accomplishments/specialization/MHRH6KLZSVVX",
+  badgeColor: "from-blue-500 to-cyan-600",
+  icon: "Brain",
+  skills: [
+    "Generative AI Fundamentals",
+    "Prompt Engineering",
+    "AI Productivity Tools",
+    "Responsible AI",
+    "AI-Assisted Problem Solving",
+    "Effective AI Communication"
+  ]
+},
+    /* {
       id: "cert-3",
       title: "Meta Front-End Developer Professional Certificate",
       issuer: "Meta / Coursera",
@@ -466,13 +504,13 @@ export const portfolioData = {
       content:
         "Alex's enthusiasm for community leadership and teaching young developers is boundless. The workshops Alex led consistently received the highest student ratings.",
       avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80"
-    }
+    } */
   ],
 
   faqs: [
     {
       q: "What types of roles or engagements are you looking for?",
-      a: "I am open to full-time Senior Full-Stack or Frontend Software Engineer roles, high-impact consulting engagements, and technical advisory roles with innovative startups."
+      a: "I am open to full-time Intern or Entry-Level Full-Stack or Frontend Software Engineer roles, high-impact consulting engagements, and technical advisory roles with innovative startups."
     },
     {
       q: "What is your primary tech stack?",
@@ -480,7 +518,7 @@ export const portfolioData = {
     },
     {
       q: "Are you open to remote work or relocation?",
-      a: "Yes! I am based in San Francisco, CA and work comfortably across global timezones (US Eastern/Pacific and European hours). I am also open to relocation for the right opportunity."
+      a: "Yes! I am based in Colombo, SL and work comfortably across global timezones (Sri Lankan hours). I am also open to relocation for the right opportunity."
     },
     {
       q: "Can you provide references or code samples?",

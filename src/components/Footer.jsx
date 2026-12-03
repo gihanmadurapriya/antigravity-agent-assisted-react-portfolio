@@ -46,7 +46,7 @@ export const Footer = () => {
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-24 bg-gradient-to-r from-indigo-500/10 via-purple-500/10 to-pink-500/10 blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Top Action Bar: Callout & Back to Top */}
         <div className="flex flex-col md:flex-row items-center justify-between pb-12 mb-12 border-b border-slate-800/80 gap-6">
           <div className="flex items-center gap-3">
@@ -55,11 +55,10 @@ export const Footer = () => {
             </div>
             <div>
               <span className="text-white font-mono font-bold text-lg">
-                Alex Morgan<span className="text-indigo-400">.dev</span>
+                Gihan Greshan<span className="text-indigo-400">.dev</span>
               </span>
               <p className="text-xs text-slate-400">
-                Architecting next-generation distributed software & user interfaces.
-              </p>
+                Engineering meaningful software solutions through innovation, precision & continuous learning.              </p>
             </div>
           </div>
 
@@ -76,7 +75,7 @@ export const Footer = () => {
 
         {/* 4-Column Grid: Brand, Navigation, Featured Projects, Newsletter */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12">
-          
+
           {/* Col 1: Bio & Status (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
             <p className="text-sm text-slate-400 leading-relaxed">
